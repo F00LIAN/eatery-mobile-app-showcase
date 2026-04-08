@@ -6,7 +6,11 @@
 
 <p align="center">
   <a href="https://youtube.com/shorts/KDbxJInOPd0?feature=share">▶ Watch Demo</a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://apps.apple.com/us/app/eateryai/id6755275536">⬇ Download on the App Store</a>
 </p>
+
+> 🟢 **Live on the Apple App Store**
 
 ---
 
